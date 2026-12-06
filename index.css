@@ -1,0 +1,208 @@
+
+/* GENERELLE INDSTILLINGER */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #111111;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.screen {
+    min-height: 100vh;
+    min-height: 100dvh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* TRIN 1: INTRO */
+
+#intro {
+    opacity: 1;
+    transition: opacity 0.25s ease-out;
+}
+
+#intro h1 {
+    font-size: clamp(60px, 15vw, 100px);
+    margin: 0;
+}
+
+#intro p {
+    font-size: clamp(22px, 6vw, 35px);
+    font-weight: bold;
+    margin: 12px 0 0;
+}
+
+#intro.fade-out {
+    opacity: 0;
+}
+
+
+/* TRIN 2: MENUKORT */
+
+#order-screen {
+    justify-content: flex-start;
+    padding: 25px 16px;
+    animation: menuFadeIn 0.4s ease;
+}
+
+.menu {
+    width: 100%;
+    max-width: 420px;
+    margin: auto;
+}
+
+.menu-label {
+    color: #c8ad85;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.menu h1 {
+    font-size: clamp(24px, 6vw, 32px);
+    line-height: 1.2;
+    margin: 0 0 22px;
+}
+
+
+/* PERSONBOKS */
+
+.menu-card {
+    background: #222222;
+    border: 1px solid #49433a;
+    border-radius: 16px;
+    padding: 15px;
+}
+
+
+/* PERSONBILLEDE */
+
+.person-image {
+    display: block;
+    width: 100%;
+    height: clamp(220px, 65vw, 340px);
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 10px;
+}
+
+
+/* NAVN */
+
+.menu-card h2 {
+    font-size: 32px;
+    margin: 18px 0;
+}
+
+
+/* PROS OG CONS */
+
+.person-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    text-align: left;
+}
+
+.person-info h3 {
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.person-info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.person-info li {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #dddddd;
+    margin-bottom: 6px;
+}
+
+.pros {
+    color: #8bc69a;
+}
+
+.cons {
+    color: #e48c8c;
+}
+
+
+/* INSTAGRAM-KNAP */
+
+.order-button {
+    display: block;
+    width: 100%;
+    background: #e9d8bd;
+    color: #171717;
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 17px;
+    margin-top: 20px;
+    border-radius: 9px;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.order-button:hover {
+    background: #fff0d6;
+    transform: scale(1.02);
+}
+
+.order-button:active {
+    transform: scale(0.98);
+}
+
+
+/* TEKST NEDERST */
+
+.subtitle {
+    color: #aaaaaa;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 22px;
+}
+
+.footer {
+    color: #888888;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 20px;
+}
+
+
+/* FADE-IN AF MENUKORTET */
+
+@keyframes menuFadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
