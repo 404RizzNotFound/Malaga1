@@ -14,17 +14,52 @@
 
 <body>
 
-    <!-- TRIN 1: INTRO -->
+    <!-- TRIN 1: VÆLG KØN -->
 
-    <section id="intro" class="screen">
+    <section id="gender-screen" class="screen">
 
-        <h1>CONGRATULATIONS</h1>
-        <p>You found you're next man</p>
+        <h1>To give you the best service, please select your gender.</h1>
+
+        <div class="gender-buttons">
+
+            <button id="male-button" class="gender-button">
+                Male
+            </button>
+
+            <button id="female-button" class="gender-button">
+                Female
+            </button>
+
+        </div>
 
     </section>
 
 
-    <!-- TRIN 2: MENUKORT -->
+    <!-- FALSK 404-FEJLSIDE -->
+
+    <section id="error-screen" class="screen" hidden>
+
+        <div class="error-cross" aria-hidden="true"></div>
+
+        <h1>404</h1>
+
+        <p>Connection lost</p>
+
+    </section>
+
+
+    <!-- TRIN 2: INTRO -->
+
+    <section id="intro" class="screen" hidden>
+
+        <h1>CONGRATULATIONS</h1>
+
+        <p>You found your next man</p>
+
+    </section>
+
+
+    <!-- TRIN 3: MENUKORT -->
 
     <section id="order-screen" class="screen" hidden>
 

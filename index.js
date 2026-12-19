@@ -1,34 +1,69 @@
 
 // HENT ELEMENTER FRA HTML
 
+const genderScreen = document.getElementById("gender-screen");
+const errorScreen = document.getElementById("error-screen");
 const intro = document.getElementById("intro");
 const orderScreen = document.getElementById("order-screen");
 
-
-// VIS INTRO I 1,5 SEKUND
-
-setTimeout(() => {
-
-    // Start fade-out
-
-    intro.classList.add("fade-out");
+const maleButton = document.getElementById("male-button");
+const femaleButton = document.getElementById("female-button");
 
 
-    // Vent 0,25 sekund
+// HVIS MAN VÆLGER MALE
+
+maleButton.addEventListener("click", () => {
+
+    // Fjern kønsvalget
+
+    genderScreen.hidden = true;
+
+    // Vis den falske fejlside
+
+    errorScreen.hidden = false;
+
+});
+
+
+// HVIS MAN VÆLGER FEMALE
+
+femaleButton.addEventListener("click", () => {
+
+    // Fjern kønsvalget
+
+    genderScreen.hidden = true;
+
+    // Vis congratulations
+
+    intro.hidden = false;
+
+
+    // Vis intro i 2,5 sekund
 
     setTimeout(() => {
 
-        // Fjern intro
+        // Start fade-out
 
-        intro.hidden = true;
+        intro.classList.add("fade-out");
 
 
-        // Vis menukort
+        // Vent 0,25 sekund
 
-        orderScreen.hidden = false;
+        setTimeout(() => {
 
-        window.scrollTo(0, 0);
+            // Fjern intro
 
-    }, 250);
+            intro.hidden = true;
 
-}, 2500);
+
+            // Vis menukort
+
+            orderScreen.hidden = false;
+
+            window.scrollTo(0, 0);
+
+        }, 250);
+
+    }, 2500);
+
+});
